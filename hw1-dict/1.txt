@@ -1,0 +1,98 @@
+INSERT apple 100
+INSERT banana 200
+INSERT cherry 300
+INSERT date 400
+INSERT elderberry 500
+FIND apple
+FIND banana
+FIND cherry
+FIND date
+FIND elderberry
+FIND grape
+SIZE
+DUMP
+INSERT apple 150
+FIND apple
+INSERT apple 999
+FIND apple
+ERASE banana
+FIND banana
+SIZE
+ERASE unknown_key
+ERASE apple
+SIZE
+DUMP
+INSERT fig 600
+INSERT grape 700
+INSERT honeydew 800
+INSERT kiwi 900
+INSERT lemon 1000
+INSERT mango 1100
+INSERT nectarine 1200
+INSERT orange 1300
+INSERT papaya 1400
+INSERT quince 1500
+DUMP
+SIZE
+INSERT invalid_key_with_spaces 123
+INSERT valid_key -9223372036854775808
+INSERT valid_key2 9223372036854775807
+FIND valid_key
+FIND valid_key2
+INSERT toolongkey_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 1
+INSERT bad_value not_a_number
+INSERT bad_value 12.5
+INSERT key_only
+FIND
+ERASE
+SIZE
+UNKNOWN_COMMAND 123
+INSERT x 1
+INSERT y 2
+INSERT z 3
+ERASE y
+ERASE x
+ERASE z
+SIZE
+DUMP
+INSERT a 1
+INSERT b 2
+INSERT c 3
+INSERT d 4
+INSERT e 5
+INSERT f 6
+INSERT g 7
+INSERT h 8
+INSERT i 9
+INSERT j 10
+SIZE
+DUMP
+ERASE a
+ERASE c
+ERASE e
+ERASE g
+ERASE i
+SIZE
+DUMP
+INSERT aa 111
+INSERT ab 222
+INSERT ac 333
+INSERT ad 444
+INSERT ae 555
+FIND aa
+FIND ab
+FIND ac
+FIND ad
+FIND ae
+SIZE
+DUMP
+INSERT test_key -100
+FIND test_key
+ERASE test_key
+FIND test_key
+SIZE
+DUMP
+INSERT final 0
+FIND final
+SIZE
+DUMP
