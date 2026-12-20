@@ -76,3 +76,4 @@ def get_k_nearest_heap(candidates, k):
 
     result.sort()
     return result
+

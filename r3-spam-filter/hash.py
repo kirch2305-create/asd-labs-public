@@ -104,3 +104,4 @@ class DoubleHashTable:
         res = [item for item in self.data if item is not None and item is not TOMB]
         res.sort(key=lambda x: x[0])
         return res
+
